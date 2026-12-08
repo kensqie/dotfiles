@@ -17,6 +17,7 @@ vim.pack.add({
 	{ src = "https://github.com/nvim-lua/plenary.nvim" },
 	{ src = "https://github.com/mikavilpas/yazi.nvim" },
 	{ src = "https://github.com/folke/which-key.nvim" },
+	{ src = "https://github.com/MeanderingProgrammer/render-markdown.nvim" },
 })
 
 require("plugins.colorscheme")
@@ -31,3 +32,4 @@ require("plugins.gitsigns")
 require("plugins.neogit")
 require("plugins.yazi")
 require("plugins.whichkey")
+require("plugins.markdown")
