@@ -15,18 +15,18 @@ cursorText = "1f1f1f"
 selectionBackground = "323232"
 selectionForeground = "d1d1d1"
 ansi = [
-	"262626", "d4938c", "a3b39a", "c8ad76", "9bafc6", "b7a2be", "8fb4b1", "808080",
-	"464646", "e7aca5", "bbc9b2", "ddc393", "b5c6d9", "cebad3", "a9ccc8", "d7d7d7",
+	"262626", "ff7480", "75cc88", "e2b65e", "80aaff", "cd94ee", "67c8db", "666666",
+	"464646", "ffa7ae", "a6edab", "ffe29b", "b5cdff", "e9beff", "a1edf5", "d1d1d1",
 ]
 
 [appearance.colors.light]
-background = "faf9f6"
-foreground = "34312d"
-accent = "b34e31"
-cursorText = "ffffff"
-selectionBackground = "d4d4d4"
-selectionForeground = "1f1f1f"
+background = "fafafa"
+foreground = "222222"
+accent = "d67550"
+cursorText = "fafafa"
+selectionBackground = "454545"
+selectionForeground = "fafafa"
 ansi = [
-	"272727", "864645", "526b51", "785d2d", "496380", "755477", "3d696a", "6b6b6b",
-	"6f6f6f", "743c3b", "455d44", "694f24", "3e5470", "644666", "325b5c", "5e5e5e",
+	"171717", "a51b36", "1c6335", "765000", "164caa", "71308b", "006071", "666666",
+	"6b6b6b", "b9324f", "26743d", "8b5e00", "2d62bc", "8847a0", "007386", "3c3c3c",
 ]
