@@ -1,0 +1,177 @@
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false
+
+[input.keyboard]
+layout = "us,ru"
+options = "ctrl:nocaps"
+repeat_rate = 30
+repeat_delay = 200
+
+[input.mouse]
+accel_profile = "flat"
+
+[input.touchpad]
+accel_profile = "flat"
+sensitivity = 0.8
+
+[output.eDP-1]
+mode = "2560x1440@120"
+scale = 1.75
+
+[layout]
+mode = "scrolling"
+extent_presets = [0.5, 1.0]
+gap = 8
+
+[appearance]
+corner_radius = 5
+border_width = 1
+outer_border_width = 0
+
+[appearance.title_bar]
+mode = "off"
+height = 24
+title_align = "center"
+button_position = "right"
+buttons = ["minimize", "maximize", "close"]
+button_gap = 8
+button_corner_radius = 100
+button_background = true
+button_glyph = "never"
+
+[appearance.blur]
+enabled = false
+
+[appearance.shadow]
+enabled = false
+
+[[window_rule]]
+shadow = true
+
+[[window_rule]]
+match.is_dialog = false
+default_scrolling_extent = 0.5
+default_floating_size = { width = 0.6, height = 0.7 }
+
+[[window_rule]]
+match.layout = "stacking"
+title_bar = "on"
+
+[overview]
+workspace_wallpaper = false
+background_blur = false
+shortcuts = false
+
+[colors.overview]
+background_tint = "#00000000"
+workspace_background = "#00000000"
+
+[[scratchpad]]
+name = "stash"
+layout.mode = "scrolling"
+layout.struts = { left = 60, right = 60, top = 60, bottom = 60 }
+
+[hot_corners.top_left]
+enabled = false
+
+[hot_corners.top_right]
+enabled = false
+
+[hot_corners.bottom_left]
+enabled = false
+
+[hot_corners.bottom_right]
+enabled = false
+
+[keybinds]
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
+"Mod+Shift+8" = "window-move-to-workspace --index 8"
+"Mod+Shift+9" = "window-move-to-workspace --index 9"
+
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-or-workspace-down"
+"Mod+K" = "window-focus-or-workspace-up"
+"Mod+L" = "window-focus-right"
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Right" = "column-move-right"
+"Mod+Shift+H" = "column-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "column-move-right"
+
+"Mod+Shift+Q" = { action = "window-close", repeat = false }
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Shift+Equal" = "window-modify-secondary-extent +0.02"
+"Mod+Comma" = "window-consume-or-expel-left"
+"Mod+Period" = "window-consume-or-expel-right"
+
+"Mod+V" = { action = "workspace-set-layout toggle scrolling stacking", repeat = false }
+
+"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Ctrl+H" = "column-focus-tab-previous"
+"Mod+Ctrl+L" = "column-focus-tab-next"
+
+"Mod+O" = { action = "overview-toggle", repeat = false }
+"Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
+
+"Mod+Shift+WheelUp" = "zoom-in"
+"Mod+Shift+WheelDown" = "zoom-out"
+
+"Mod+S" = "scratchpad-toggle stash"
+"Mod+Shift+S" = { action = "window-toggle-scratchpad stash", repeat = false }
+
+"Mod+Escape" = "session-quit"
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+
+"Mod+Space" = { action = "keyboard-layout-next", repeat = false }
+
+"Mod+Return" = { action = "spawn ghostty", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Mod" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+B" = { action = "spawn noctalia msg bar-toggle", repeat = false }
+"Alt+Tab" = { action = "spawn noctalia msg window-switcher hold current", repeat = false }
+"Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold current reverse", repeat = false }
+"Mod+Tab" = { action = "spawn noctalia msg window-switcher hold all", repeat = false }
+"Mod+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold all reverse", repeat = false }
