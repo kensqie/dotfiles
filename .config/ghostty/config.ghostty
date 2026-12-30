@@ -1,0 +1,7 @@
+term = "xterm-256color"
+theme = "dark:dark,light:light"
+
+font-family = "JetBrains Mono NL"
+font-size = "16"
+
+mouse-hide-while-typing = "true"

@@ -1,6 +1,6 @@
 * {
-	font-family: '{{ .appearance.font.monospace }}', '{{ .appearance.font.icons }}';
-	font-size: {{ .appearance.font.panelSize }}px;
+	font-family: 'JetBrains Mono NL', 'Font Awesome 5 Free Solid';
+	font-size: 14px;
 }
 
 window#waybar {
