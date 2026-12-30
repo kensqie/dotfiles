@@ -1,7 +1,7 @@
 term = "xterm-256color"
-theme = "dark:dark,light:light"
+theme = "noctalia"
 
-font-family = "JetBrains Mono NL"
+font-family = "monospace"
 font-size = "16"
 
 mouse-hide-while-typing = "true"

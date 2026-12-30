@@ -1,0 +1,151 @@
+[theme]
+source = "builtin"
+builtin = "Catppuccin"
+
+[theme.templates]
+builtin_ids = [
+	"gtk3",
+	"gtk4",
+	"umbriel",
+	"luciole",
+	"ghostty",
+]
+
+[wallpaper]
+transition = ["fade"]
+
+[shell]
+font_family = "sans-serif"
+clipboard_history_max_entries = 20
+corner_radius_scale = 0.4
+circular_avatar = false
+
+[shell.panel]
+shadow = true
+launcher_placement = "floating"
+launcher_position = "center"
+control_center_placement = "floating"
+control_center_position = "center"
+clipboard_placement = "floating"
+clipboard_position = "center"
+wallpaper_placement = "floating"
+wallpaper_position = "center"
+session_placement = "floating"
+session_position = "center"
+polkit_placement = "floating"
+polkit_position = "center"
+
+[shell.animation]
+speed = 2.0
+
+[shell.launcher]
+layout = "simple"
+compact = true
+categories = false
+show_navigation_labels = false
+
+[shell.window_switcher]
+style = "icons"
+mru = true
+show_count = false
+
+[shell.screenshot]
+directory = "/tmp"
+save_to_file = false
+copy_to_clipboard = true
+
+[bar.default]
+position = "top"
+thickness = 30
+background_opacity = 1.0
+border = "outline_variant"
+border_width = 0
+margin_ends = 0
+margin_edge = 0
+margin_opposite_edge = 0
+radius = 0
+capsule_radius = 5
+widget_spacing = 16
+shadow = false
+compositor_blur = false
+hover_highlight = false
+auto_hide = false
+auto_hide_delay_ms = 1000
+reserve_space = true
+show_on_workspace_switch = false
+start = ["launcher", "workspaces"]
+center = ["clock"]
+end = ["brightness", "volume", "battery", "bluetooth", "network", "keyboard_layout"]
+
+[control_center]
+sidebar = "compact"
+width = 800
+hidden_tabs = ["weather", "screen-time"]
+shortcuts = [
+	{ type = "wifi" },
+	{ type = "bluetooth" },
+	{ type = "dark_mode" },
+	{ type = "nightlight" },
+	{ type = "caffeine" },
+	{ type = "clipboard" },
+]
+
+[control_center.calendar]
+show_events_card = false
+show_week_numbers = true
+
+[control_center.media]
+show_visualizer = false
+
+[lockscreen]
+lock_before_suspend = true
+transition = ["zoom"]
+blur_intensity = 0.0
+
+[idle.behavior.lock]
+timeout = 900
+action = "lock"
+
+[idle.behavior.screen-off]
+timeout = 960
+action = "screen_off"
+
+[idle.behavior.suspend]
+timeout = 1200
+action = "lock_and_suspend"
+
+[notification]
+position = "top_right"
+width = 360
+offset_x = 16
+offset_y = 16
+background_opacity = 1.0
+border = true
+border_color = "outline_variant"
+border_width = 1.0
+show_app_name = false
+show_progress_bar = false
+
+[osd]
+position = "top_center"
+offset_y = 16
+background_opacity = 1.0
+border = true
+border_color = "outline_variant"
+border_width = 1.0
+hide_delay_ms = 1000
+
+[widget.network]
+show_label = false
+
+[widget.workspaces]
+empty_color = "on_surface_variant"
+focused_color = "on_surface"
+occupied_color = "on_surface_variant"
+style = "minimal"
+
+[dock]
+enabled = false
+
+[weather]
+enabled = false

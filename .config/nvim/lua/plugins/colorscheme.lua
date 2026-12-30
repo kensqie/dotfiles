@@ -1,5 +1,8 @@
-require("vscode").setup({
-	transparent = true,
+require("catppuccin").setup({
+	no_italic = true,
+	no_bold = true,
+	transparent_background = true,
+	float = { transparent = true },
 })
 
-vim.cmd.colorscheme("vscode")
+vim.cmd.colorscheme("catppuccin")

@@ -1,6 +1,5 @@
 vim.pack.add({
-	{ src = "https://github.com/Mofiqul/vscode.nvim" },
-	{ src = "https://github.com/nvim-lualine/lualine.nvim" },
+	{ src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
 	{ src = "https://github.com/windwp/nvim-autopairs" },
 	{ src = "https://github.com/hrsh7th/nvim-cmp" },
 	{ src = "https://github.com/hrsh7th/cmp-buffer" },
@@ -21,7 +20,6 @@ vim.pack.add({
 })
 
 require("plugins.colorscheme")
-require("plugins.lualine")
 require("plugins.treesitter")
 require("plugins.lsp")
 require("plugins.cmp")
