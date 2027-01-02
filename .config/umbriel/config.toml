@@ -55,7 +55,7 @@ default_scrolling_extent = 0.5
 default_floating_size = { width = 0.6, height = 0.7 }
 
 [[window_rule]]
-match.layout = "stacking"
+match.is_floating = true
 title_bar = "on"
 
 [overview]
@@ -70,7 +70,7 @@ workspace_background = "#00000000"
 [[scratchpad]]
 name = "stash"
 layout.mode = "scrolling"
-layout.struts = { left = 60, right = 60, top = 60, bottom = 60 }
+layout.struts = { left = 36, right = 36, top = 72, bottom = 72 }
 
 [hot_corners.top_left]
 enabled = false
