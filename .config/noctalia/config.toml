@@ -17,6 +17,7 @@ transition = ["fade"]
 [shell]
 font_family = "sans-serif"
 clipboard_history_max_entries = 20
+polkit_agent = true
 corner_radius_scale = 0.4
 circular_avatar = false
 
